@@ -2,7 +2,7 @@
 
 Esta es la introducción para el algoritmo búsqueda en profundidad
 
-# Desarrollo
+## Desarrollo
 
 Este es el desarrollo
 
