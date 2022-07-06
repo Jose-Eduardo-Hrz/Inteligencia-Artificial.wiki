@@ -1,1 +1,3 @@
-# Algoritmos No Informados
+# Introducción 
+
+Esta es la introducción para los alguarismos no informados
